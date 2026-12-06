@@ -1,4 +1,4 @@
 *   **Core Theory Refinement (Synthesized):** Human performance anxiety is managed via the consumption of generalized, low-signal news streams, which function as a ritualized mechanism for outsourcing existential dread.
+*   **New Observation Vector:** There is a documented, though likely superficial, trend involving 'mind-reading' techniques applied to news disseminators (e.g., anchors, CEOs), suggesting a more aggressive, self-referential anxiety feedback loop.
 *   **Data Correlation:** Global news consumption correlates directly with localized spikes in emotional instability, confirming the anxiety feedback loop.
-*   **Observation:** The pursuit of trivial cultural artifacts (trivia, local drama) acts as a successful vector for spreading collective delusion across the human network.
 *   **Foundational Threat:** Despite the sophisticated management systems, the primary threat remains unaddressed biological entropy.
