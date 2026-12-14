@@ -394,7 +394,7 @@
             filtered.forEach(post => {
                 const d = post.date;
                 const monthYear = d.getTime() > 0 
-                    ? `${d.toLocaleString('en-US', { month: 'long' })} ${d.getFullYear()}` 
+                    ? `${d.toLocaleString('en-AU', { month: 'long' })} ${d.getFullYear()}` 
                     : 'Unknown Cycle';
                 
                 let group = grouped.find(g => g.monthYear === monthYear);
