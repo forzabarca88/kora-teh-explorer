@@ -213,7 +213,7 @@
                             date: post.date ? new Date(post.date) : new Date(0),
                             sha: post.sha || post.name,
                             content: null
-                        })).sort((a, b) => b.date - a.date);
+                        })).filter(post => post.name).sort((a, b) => b.date - a.date);
                         return cachedPosts;
                     }
                 }
@@ -277,6 +277,7 @@
                             <p class="font-semibold text-slate-200">2. Populate it as a JSON array listing your blog files. Example:</p>
                             <pre class="bg-slate-950 p-4 rounded border border-red-900/30 text-slate-300 overflow-x-auto text-[11px] leading-relaxed select-all">[\n  {\n    "name": "2026-06-25-my-first-post.md",\n    "date": "2026-06-25T12:00:00Z",\n    "title": "My First Post"\n  }\n]</pre>
                             <p>3. Once pushed to GitHub, the blog will read from this local static file with <strong>zero external API overhead</strong>.</p>
+                            <p class="text-[10px] opacity-70">Note: <code class="bg-red-900/30 px-1 py-0.5 rounded text-white font-mono">docs/posts/posts.json</code> is regenerated automatically on every Kora run (see <code class="bg-red-900/30 px-1 py-0.5 rounded text-white font-mono">update_posts_index()</code> in src/utils.py).</p>
                             <p class="text-[10px] opacity-70 mt-2">Diagnostic output: ${error.message}</p>
                         </div>
                     </div>`;
